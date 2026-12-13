@@ -43,8 +43,8 @@ Full-Stack Developer | AI Enthusiast | Tech Creator
 ### 🌐 Connect With Me
 
 - 💼 LinkedIn: [Oshan Iroshan](https://www.linkedin.com/in/oshan-iroshan-971082438)
-- 💻 GitHub: [@ioshandev](https://github.com/ioshandev)
-- 🌐 Portfolio: [Visit Website](https://ioshandev.github.io/-portfolio/)
+- 💻 GitHub: [@ioshandev](https://github.com/zayndevv)
+- 🌐 Portfolio: [Visit Website](https://zayndevv.github.io/Portfolio/)
 - ✈️ Telegram: [@OshanDev](https://t.me/OshanDev)
 
 ---
