@@ -1,58 +1,145 @@
+# 👋 Hey, I'm Oshan Iroshan
 
-<h1 align="center">Hi, I'm Zyan 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Full-Stack Developer | AI Enthusiast | Tech Creator
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Creative+Problem+Solver;Building+Digital+Experiences;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 
-<p align="center">
-  Building digital experiences through code and creativity.
-</p>
+### Building things for the web. Exploring what's next. ⚡
 
-<p align="center">
-  <a href="https://github.com/ioshandev">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/oshan-iroshan-971082438">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-080E1C?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/ioshandev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-080E1C?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/oshan-iroshan-971082438)
+[![Telegram](https://img.shields.io/badge/Telegram-080E1C?style=for-the-badge&logo=telegram&logoColor=00E5FF)](https://t.me/OshanDev)
+
+<img src="https://komarev.com/ghpvc/?username=ioshandev&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## `$ whoami`
 
-- 🚀 Interested in building modern web applications.
-- 🤖 Exploring Artificial Intelligence and AI-powered tools.
-- 💻 Working with full-stack technologies.
-- 🌱 Always learning and improving my skills.
-- 🎯 Focused on creating useful digital products.
+```javascript
+const oshan = {
+    name: "Oshan Iroshan",
+    username: "ioshandev",
+    role: "Developer",
+    interests: [
+        "Full-Stack Development",
+        "AI & Automation",
+        "Creative Web Applications",
+        "Open Source"
+    ],
+    philosophy: "Build. Break. Learn. Repeat.",
+    status: "Always building something new 🚀"
+};
+```
 
-### 🛠️ Technologies & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,python,cloudflare,git,github,vscode" />
-</p>
-
-### 🚀 Featured Projects
-
-- **DevVault** — Developer Productivity Platform
-- **PixelForge** — AI Website Studio
-- **SaveMate** — Telegram Media Downloader
-
-### 🌐 Connect With Me
-
-- 💼 LinkedIn: [Oshan Iroshan](https://www.linkedin.com/in/oshan-iroshan-971082438)
-- 💻 GitHub: [@ioshandev](https://github.com/zayndevv)
-- 🌐 Portfolio: [Visit Website](https://zayndevv.github.io/Portfolio/)
-- ✈️ Telegram: [@OshanDev](https://t.me/OshanDev)
+I enjoy turning ideas into functional digital products. My interests include modern web technologies, AI-powered applications, automation, and creating experiences that feel great to use.
 
 ---
 
-<p align="center">
-  <b>Code. Create. Innovate.</b>
-</p>
+## ⚡ Tech Arsenal
 
-<p align="center">
-  Always learning. Always building. 🚀
-</p>
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,python,java" />
+
+### Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,cloudflare,git,github,vscode" />
+
+### Currently Exploring
+<img src="https://skillicons.dev/icons?i=ai,docker,supabase,figma" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ PixelForge
+AI-powered website creation studio.
+
+**Focus:** Web development, AI, live previews.
+
+</td>
+<td width="50%">
+
+### 🛠️ DevVault
+Developer productivity workspace.
+
+**Focus:** Projects, tools, dashboards and automation.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📦 SaveMate
+Telegram media downloader project.
+
+**Focus:** Bots, APIs and automation.
+
+</td>
+<td width="50%">
+
+### 💡 What's Next?
+Always experimenting with new ideas.
+
+**Focus:** Building useful digital products.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ioshandev&show_icons=true&hide_border=true&bg_color=080E1C&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ioshandev&layout=compact&hide_border=true&bg_color=080E1C&title_color=00E5FF&text_color=FFFFFF" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ioshandev&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=888888" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ioshandev/ioshandev/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## 🎯 My Developer Mindset
+
+> "Great software isn't just written. It's imagined, engineered, and continuously improved."
+
+- 🚀 Build projects that solve real problems.
+- 🧠 Learn something new every day.
+- ⚡ Experiment with emerging technologies.
+- 🌍 Explore the open-source ecosystem.
+- 💻 Turn ambitious ideas into working products.
+
+---
+
+<div align="center">
+
+### Thanks for visiting my corner of GitHub! 💙
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Keep+building.+Keep+creating.;See+you+in+the+next+commit+%F0%9F%9A%80" />
+
+**© Oshan Iroshan · Built with passion and code.**
+
+</div>
